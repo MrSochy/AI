@@ -1,3 +1,4 @@
+# Okno pro kresleni cislic a jejich rozpoznani modelem
 import tkinter as tk
 from PIL import Image, ImageDraw, ImageOps
 import numpy as np
