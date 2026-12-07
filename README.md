@@ -8,3 +8,8 @@ Instalace:
 Spusteni:
 
     python mnist.py
+
+Soubory:
+
+- mnist.py - definice a trenink site
+- drawapp.py - okno pro kresleni cislic
